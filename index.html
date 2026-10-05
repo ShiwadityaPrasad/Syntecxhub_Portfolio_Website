@@ -41,9 +41,11 @@
           I am a <span class="role"></span>
         </div>
         <p class="desc">
-          I am a BCA student and aspiring frontend developer.
-          This portfolio is my first project and part of my learning journey.
-        </p>
+          I am a BCA student and Full-Stack Web Developer focused on building
+          responsive, user-friendly and practical web applications.
+          I enjoy turning ideas into real-world projects and continuously
+          improving my development skills.
+</p>
         <a href="#projects" class="btn">View My Project</a>
 
       </div>
@@ -91,7 +93,7 @@
             </p>
 
             <div class="btnGroup">
-              <button class="btn btnProject">View Source</button>
+              <a href="https://musicplayerca.netlify.app/" class="btn">Live Demo</a>
               <a href="">
                 <i title="GitHubLink" class="fa-brands fa-github icon"></i>
               </a>
@@ -103,6 +105,116 @@
         </div>
       </div>
     </section>
+
+    <!-- Project 02 -->
+<div class="projectCard" id="project2">
+
+  <div class="projectNumber leftNumber">02</div>
+
+  <div class="projectContent rightProjectContent">
+
+    <div class="projectSkillsContainer">
+      <img class="projectSkill" src="./images/stack/HTML.png" alt="HTML" />
+      <img class="projectSkill" src="./images/stack/CSS.png" alt="CSS" />
+      <img class="projectSkill" src="./images/stack/Javascript.svg" alt="JavaScript" />
+    </div>
+
+    <h2 class="projectHeading">Weather App</h2>
+
+    <p class="projectSubHeading">
+      A responsive weather application that provides real-time weather
+      information using the OpenWeatherMap API, with location-based
+      weather, async/await, and a dark mode feature.
+    </p>
+
+    <div class="btnGroup">
+      <a href="https://weatherapp-task4.netlify.app/" class="btn">Live Demo</a>
+      <a href="https://github.com/ShiwadityaPrasad/Syntecxhub_Weather_App.git" target="_blank">
+        <i title="GitHub Link" class="fa-brands fa-github icon"></i>
+      </a>
+
+  </div>
+
+  </div>
+
+</div>
+
+
+
+<!-- Project 03 -->
+<div class="projectCard" id="project3">
+
+  <div class="projectNumber rightNumber">03</div>
+
+  <div class="projectContent leftProjectContent">
+
+    <div class="projectSkillsContainer">
+      <img class="projectSkill" src="./images/stack/HTML.png" alt="HTML" />
+      <img class="projectSkill" src="./images/stack/CSS.png" alt="CSS" />
+      <img class="projectSkill" src="./images/stack/Javascript.svg" alt="JavaScript" />
+    </div>
+
+    <h2 class="projectHeading">Music Player</h2>
+
+    <p class="projectSubHeading">
+      A responsive music player built with HTML, CSS and JavaScript,
+      featuring play/pause, next and previous controls, progress bar,
+      volume control, playlist and autoplay functionality.
+    </p>
+
+    <div class="btnGroup">
+
+      <a href="https://musicplayerca.netlify.app/" class="btn">Live Demo</a>
+      <a
+        
+        href="https://github.com/ShiwadityaPrasad/CodeAlpha_Music_Player"
+        target="_blank"
+      >
+        <i title="GitHub Link" class="fa-brands fa-github icon"></i>
+      </a>
+
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Project 04 -->
+<div class="projectCard" id="project4">
+
+  <div class="projectNumber leftNumber">04</div>
+
+  <div class="projectContent rightProjectContent">
+
+    <div class="projectSkillsContainer">
+      <img class="projectSkill" src="./images/stack/HTML.png" alt="HTML" />
+      <img class="projectSkill" src="./images/stack/CSS.png" alt="CSS" />
+      <img class="projectSkill" src="./images/stack/Javascript.svg" alt="JavaScript" />
+    </div>
+
+    <h2 class="projectHeading">Quiz App</h2>
+
+    <p class="projectSubHeading">
+      An interactive quiz application built with HTML, CSS and JavaScript,
+      featuring multiple questions, answer selection, score tracking,
+      and a responsive user interface.
+    </p>
+
+    <div class="btnGroup">
+
+      <a href="https://syntecxhubtask03.netlify.app/" class="btn">Live Demo</a>
+      <a
+        href="https://github.com/ShiwadityaPrasad/Syntecxhub_Quiz_App"
+        target="_blank"
+      >
+        <i title="GitHub Repository" class="fa-brands fa-github icon"></i>
+      </a>
+    </div>
+
+  </div>
+
+</div>
     <!-- Project Section End  -->
 
     <!-- Skill Section Start  -->
@@ -130,6 +242,10 @@
         <img src="./images/stack/Tailwind.png" alt="" class="skillsLogo" />
         <img src="./images/stack/Git.svg" alt="" class="skillsLogo" />
         <img src="./images/stack/Github.svg" alt="" class="skillsLogo" />
+        <img src="./images/stack/MongoDB.svg" alt="" class="skillsLogo" />
+        <img src="./images/stack/NodeJs.svg" alt="" class="skillsLogo" />
+        <img src="./images/stack/Redux.svg" alt="" class="skillsLogo" />
+        
       </div>
     </section>
     <!-- Skill Section End  -->
@@ -141,31 +257,34 @@
         <h3>Questions, Thoughts, Or Just Want To Say Hello?</h3>
 
         <div class="contactUsForm">
-          <form action="#">
+            <form name="contact" method="POST" data-netlify="true">
             <div class="formFieldContainer">
               <input class="formField"
               type="text"
-              placeholder="Enter your name" />
+              placeholder="Enter your name" 
+              required />
 
             </div>
 
             <div class="formFieldContainer">
               <input class="formField" 
               type="email" 
-              placeholder="Enter your email address" />
+              placeholder="Enter your email address" 
+              required />
 
             </div>
 
             <div class="formFieldContainer">
               <input class="formField" 
               type="text" 
-              placeholder="Enter your Subject address" />
+              placeholder="Enter your Subject address"
+              required />
 
             </div>
             
             <div class="formFieldContainer">
               <textarea class="formField" name="message" id="" cols="30" rows="10"
-                placeholder="Enter your message"></textarea>
+                placeholder="Enter your message"required></textarea>
             </div>
             <div class="formBtn">
               <button type="submit" class="btn" id="submit-btn">
@@ -209,8 +328,8 @@
   <script>
     var typeData = new Typed(".role", {
       strings: [
-        "Frontend Developer Intern",
-        "Web Development Learner",
+        "Full-Stack Web Developer",
+        "Frontend Developer",
         "BCA Student"
       ],
       loop: true,

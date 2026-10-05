@@ -305,6 +305,22 @@ nav ul li a:hover {
   right: 5%;
 }
 
+#project2 {
+  background-image: url(./Images/projects/Project2.png);
+  right: 5%;
+}
+
+
+#project3 {
+  background-image: url(./Images/projects/Project3.png);
+  right: 5%;
+}
+
+#project4 {
+  background-image: url(./Images/projects/Project4.png);
+  right: 5%;
+}
+
 
 .projectCard {
   width: 80%;
@@ -383,7 +399,8 @@ nav ul li a:hover {
 }
 
 .leftProjectContent {
-  left: 5%;
+    left: 10%;
+    padding-top: 80px;
 }
 
 .rightProjectContent {
@@ -639,3 +656,40 @@ footer {
   display: flex;
   gap: 1rem;
 }
+
+/* Hero Layout Fix */
+.heroSection {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  width: 1200px !important;
+  margin: 4rem auto !important;
+}
+
+.infoContainer {
+  width: 55% !important;
+  flex-shrink: 0 !important;
+}
+
+.imgContainer {
+  width: 40% !important;
+  flex-shrink: 0 !important;
+  position: relative !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+/* Project Cards Fix */
+
+.projectContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 180px;
+}
+
+
+
+
+
